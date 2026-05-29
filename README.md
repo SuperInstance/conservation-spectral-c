@@ -126,3 +126,5 @@ Runs `test_basic` (5-node path graph, eigenvalue verification) and `test_chords`
 ## License
 
 MIT
+
+Part of the [SuperInstance OpenConstruct](https://github.com/SuperInstance/OpenConstruct) ecosystem.
